@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RePhone | Assistência Técnica de Celulares em Aracruz</title>
+    <meta name="description" content="RePhone é uma assistência técnica especializada em smartphones em Aracruz/ES. Troca de tela, bateria, conector, câmera e outros reparos. 14 anos de experiência e 90 dias de garantia.">
+    <meta name="keywords" content="assistência técnica Aracruz, conserto de celular Aracruz, troca de tela Aracruz, troca de bateria Aracruz, assistência iPhone Aracruz, assistência Samsung Aracruz, conserto de smartphone Aracruz">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --green: #115e3b;
+            --green-hover: #0e4c2f;
+            --green-dark: #093320;
+            --gold: #c5a059;
+            --gold-hover: #b38f4d;
+            --bg-main: #faf9f6;
+            --bg-white: #ffffff;
+            --text-dark: #1f2937;
+            --text-light: #4b5563;
+            --border-color: #e5e7eb;
+            --radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg-main);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+            border: none;
+            font-size: 1rem;
+            gap: 8px;
+        }
+
+        .btn-green {
+            background-color: var(--green);
+            color: white;
+        }
+
+        .btn-green:hover {
+            background-color: var(--green-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(17, 94, 59, 0.2);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 2px solid var(--text-dark);
+            color: var(--text-dark);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--text-dark);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .btn-gold {
+            background-color: var(--gold);
+            color: white;
+        }
+
+        .btn-gold:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(197, 160, 89, 0.2);
+        }
+
+        /* Header */
+        header {
+            background-color: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.02);
+            height: 80px;
+            display: flex;
+            align-items: center;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 100%;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+            text-transform: uppercase;
+        }
+
+        .logo .re { color: var(--gold); }
+        .logo .phone { color: var(--green); }
+
+        nav ul {
+            display: flex;
+            gap: 32px;
+        }
+
+        nav a {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: var(--text-light);
+            transition: var(--transition);
+        }
+
+        nav a:hover {
+            color: var(--green);
+        }
+
+        .hamburger {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: var(--text-dark);
+        }
+
+        /* Hero */
+        .hero {
+            padding: 140px 0 80px;
+            background: radial-gradient(circle at top right, #ffffff, var(--bg-main));
+        }
+
+        .hero .container {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-title {
+            font-size: 3.75rem;
+            line-height: 1.15;
+            font-weight: 800;
+            margin-bottom: 24px;
+            letter-spacing: -1.5px;
+        }
+
+        .hero-subtitle {
+            font-size: 1.15rem;
+            color: var(--text-light);
+            margin-bottom: 40px;
+            max-width: 520px;
+        }
+
+        .hero-actions {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .hero-info {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-light);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-image {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+        }
+
+        .hero-media-wrapper {
+            width: 100%;
+            max-width: 450px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-white);
+        }
+
+        .hero-video {
+            width: 100%;
+            height: auto;
+            display: block;
+            object-fit: cover;
+        }
+
+        /* Trust Bar */
+        .trust-bar {
+            background-color: var(--bg-white);
+            padding: 40px 0;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .trust-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .trust-item {
+            text-align: center;
+            flex: 1;
+            min-width: 180px;
+        }
+
+        .trust-item h4 {
+            color: var(--green);
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .trust-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            font-weight: 500;
+        }
+
+        /* Sections General */
+        .section {
+            padding: 100px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 64px;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 16px;
+            letter-spacing: -0.5px;
+        }
+
+        .section-subtitle {
+            color: var(--text-light);
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Services */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .service-card {
+            background: var(--bg-white);
+            padding: 32px 24px;
+            border-radius: var(--radius);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.01);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.04);
+            border-color: var(--green);
+        }
+
+        .service-icon {
+            width: 48px;
+            height: 48px;
+            background-color: rgba(17, 94, 59, 0.05);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--green);
+            margin-bottom: 24px;
+            font-size: 1.3rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .service-card p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Highlight Section */
+        .highlight {
+            background-color: var(--bg-white);
+        }
+
+        .highlight-container {
+            display: flex;
+            align-items: center;
+            gap: 64px;
+        }
+
+        .highlight-text {
+            flex: 1;
+        }
+
+        /* How it Works */
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+        }
+
+        .step-item {
+            position: relative;
+        }
+
+        .step-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--gold);
+            margin-bottom: 16px;
+            opacity: 0.4;
+        }
+
+        .step-item h3 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .step-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Differentiators */
+        .diff-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 32px;
+        }
+
+        .diff-item {
+            padding-left: 20px;
+            border-left: 3px solid var(--green);
+        }
+
+        .diff-item h4 {
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        .diff-item p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+        }
+
+        /* Brands */
+        .brands {
+            background-color: var(--bg-white);
+            text-align: center;
+        }
+        
+        .brands-list {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+            color: var(--text-light);
+            font-weight: 700;
+            font-size: 1.3rem;
+        }
+
+        /* Quote Form */
+        .quote-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: var(--bg-white);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+            border: 1px solid var(--border-color);
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 0.95rem;
+            font-weight: 600;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 14px 16px;
+            border: 1px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: var(--transition);
+            background-color: var(--bg-main);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--green);
+            background-color: var(--bg-white);
+            box-shadow: 0 0 0 4px rgba(17, 94, 59, 0.1);
+        }
+
+        textarea.form-control {
+            resize: vertical;
+            height: 120px;
+        }
+
+        .btn-submit {
+            width: 100%;
+            border: none;
+        }
+
+        /* Reviews */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+        }
+
+        .review-card {
+            background: var(--bg-white);
+            padding: 32px;
+            border-radius: var(--radius);
+            border: 1px solid var(--border-color);
+        }
+
+        .stars {
+            color: var(--gold);
+            margin-bottom: 16px;
+            font-size: 1.1rem;
+        }
+
+        .review-text {
+            font-size: 1rem;
+            color: var(--text-light);
+            font-style: italic;
+            margin-bottom: 16px;
+        }
+
+        .review-author {
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        /* Location Frame (Last Frame Update) */
+        .location-showcase {
+            margin-top: 48px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            align-items: center;
+        }
+
+        .media-box {
+            width: 100%;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: 0 12px 24px rgba(0,0,0,0.05);
+            border: 1px solid var(--border-color);
+            background-color: #e5e7eb;
+        }
+
+        .media-box video, .media-box img {
+            width: 100%;
+            height: 320px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Final CTA */
+        .cta-final {
+            background-color: var(--green-dark);
+            color: white;
+            text-align: center;
+        }
+
+        .cta-final .section-subtitle {
+            color: rgba(255,255,255,0.8);
+            margin-bottom: 40px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--bg-white);
+            padding: 60px 0 24px;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-col h4 {
+            font-size: 1.1rem;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+
+        .footer-col p, .footer-col a {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 12px;
+            display: block;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 24px;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        /* Floating WhatsApp */
+        .float-wa {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        .float-wa:hover {
+            transform: scale(1.1);
+        }
+
+        /* Animations Utils */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .fade-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive Architecture */
+        @media (max-width: 992px) {
+            .hero .container, .highlight-container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .hero-subtitle {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-actions {
+                justify-content: center;
+            }
+            .hero-info {
+                justify-content: center;
+            }
+            .steps-container {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 32px;
+            }
+            .location-showcase {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 70px 0;
+            }
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 80px;
+                left: 0;
+                width: 100%;
+                background: var(--bg-white);
+                padding: 24px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+                border-top: 1px solid var(--border-color);
+            }
+            nav ul.active {
+                display: flex;
+            }
+            .hamburger {
+                display: block;
+            }
+            .header-btn {
+                display: none;
+            }
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-actions {
+                flex-direction: column;
+                width: 100%;
+                max-width: 320px;
+                margin: 0 auto 32px;
+            }
+            .steps-container {
+                grid-template-columns: 1fr;
+            }
+            .trust-content {
+                flex-direction: column;
+                gap: 32px;
+            }
+            .media-box video, .media-box img {
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <span class="re">Re</span><span class="phone">Phone</span>
+            </div>
+            <nav>
+                <button class="hamburger" id="hamburger">☰</button>
+                <ul id="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#como-funciona">Como funciona</a></li>
+                    <li><a href="#sobre">Sobre nós</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="https://wa.me/5527995291669" target="_blank" class="btn btn-green header-btn">Falar no WhatsApp</a>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-text fade-up">
+                <h1 class="hero-title">Seu celular.<br>Nosso cuidado.</h1>
+                <p class="hero-subtitle">Assistência especializada para smartphones, com experiência, transparência, peças de qualidade e 90 dias de garantia.</p>
+                <div class="hero-actions">
+                    <a href="https://wa.me/5527995291669" target="_blank" class="btn btn-green">Pedir orçamento</a>
+                    <a href="#servicos" class="btn btn-outline">Conhecer serviços</a>
+                </div>
+                <div class="hero-info">
+                    <span>14 anos de experiência • Brasil + Portugal</span>
+                </div>
+            </div>
+            <div class="hero-image fade-up">
+                <div class="hero-media-wrapper">
+                    <video class="hero-video" autoplay loop muted playsinline>
+                        <source src="videosite.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="trust-bar fade-up">
+        <div class="container trust-content">
+            <div class="trust-item">
+                <h4>14 anos</h4>
+                <p>de experiência</p>
+            </div>
+            <div class="trust-item">
+                <h4>90 dias</h4>
+                <p>de garantia</p>
+            </div>
+            <div class="trust-item">
+                <h4>Gratuito</h4>
+                <p>orçamento</p>
+            </div>
+            <div class="trust-item">
+                <h4>Retirada e entrega</h4>
+                <p>em Aracruz Sede</p>
+            </div>
+        </div>
+    </div>
+
+    <section id="servicos" class="section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Tudo para manter seu smartphone funcionando.</h2>
+                <p class="section-subtitle">Avaliamos o problema e apresentamos a solução antes de qualquer serviço.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-up">
+                    <div class="service-icon">📱</div>
+                    <h3>Troca de tela</h3>
+                    <p>Displays de alta qualidade para devolver o brilho e sensibilidade do seu toque.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">🔋</div>
+                    <h3>Troca de bateria</h3>
+                    <p>Recupere a autonomia original do seu aparelho com baterias selecionadas.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">🔌</div>
+                    <h3>Conector de carga</h3>
+                    <p>Solução definitiva para aparelhos que não carregam ou apresentam mau contato.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">📷</div>
+                    <h3>Câmera</h3>
+                    <p>Reparo e substituição de lentes e módulos fotográficos.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Tampa traseira</h3>
+                    <p>Estética e proteção renovadas para a traseira do seu smartphone.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">🔊</div>
+                    <h3>Áudio e microfone</h3>
+                    <p>Volte a ouvir e ser ouvido com clareza em suas ligações e áudios.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">⚙️</div>
+                    <h3>Software</h3>
+                    <p>Atualizações, correções de falhas e restaurações de sistema.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">⚠️</div>
+                    <h3>Aparelho que não liga</h3>
+                    <p>Diagnóstico preciso para equipamentos completamente inoperantes.</p>
+                </div>
+                <div class="service-card fade-up">
+                    <div class="service-icon">🎧</div>
+                    <h3>Acessórios</h3>
+                    <p>Cabos, fontes e películas de proteção testados e aprovados.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="como-funciona" class="section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Simples do começo ao fim.</h2>
+            </div>
+            <div class="steps-container">
+                <div class="step-item fade-up">
+                    <div class="step-number">01</div>
+                    <h3>Você chama</h3>
+                    <p>Conte pelo WhatsApp o que aconteceu com o aparelho.</p>
+                </div>
+                <div class="step-item fade-up">
+                    <div class="step-number">02</div>
+                    <h3>Nós avaliamos</h3>
+                    <p>Identificamos o problema e explicamos a solução de forma transparente.</p>
+                </div>
+                <div class="step-item fade-up">
+                    <div class="step-number">03</div>
+                    <h3>Você aprova</h3>
+                    <p>O reparo começa somente após a sua autorização sobre o orçamento.</p>
+                </div>
+                <div class="step-item fade-up">
+                    <div class="step-number">04</div>
+                    <h3>Você recebe</h3>
+                    <p>Retire na RePhone ou utilize nossa retirada e entrega rápida.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="section highlight">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Experiência que atravessa fronteiras.</h2>
+                <p class="section-subtitle">São 14 anos trabalhando com tecnologia e manutenção de smartphones, com experiência profissional no Brasil e em Portugal.</p>
+            </div>
+
+            <div class="diff-grid">
+                <div class="diff-item fade-up">
+                    <h4>Experiência</h4>
+                    <p>14 anos trabalhando com smartphones.</p>
+                </div>
+                <div class="diff-item fade-up">
+                    <h4>Transparência</h4>
+                    <p>Diagnóstico e orçamento antes do reparo.</p>
+                </div>
+                <div class="diff-item fade-up">
+                    <h4>Qualidade</h4>
+                    <p>Peças selecionadas para cada serviço.</p>
+                </div>
+                <div class="diff-item fade-up">
+                    <h4>Garantia</h4>
+                    <p>90 dias no serviço realizado.</p>
+                </div>
+                <div class="diff-item fade-up">
+                    <h4>Comodidade</h4>
+                    <p>Retirada e entrega em Aracruz Sede.</p>
+                </div>
+                <div class="diff-item fade-up">
+                    <h4>Segurança</h4>
+                    <p>Nota fiscal e acompanhamento.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section brands">
+        <div class="container fade-up">
+            <h2 class="section-title">Trabalhamos com as principais marcas.</h2>
+            <div class="brands-list">
+                <span>Apple</span>
+                <span>Samsung</span>
+                <span>Xiaomi</span>
+                <span>Motorola</span>
+                <span>Redmi</span>
+                <span>POCO</span>
+                <span>realme</span>
+                <span>Outras</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section">
+        <div class="container">
+            <div class="section-header fade-up">
+                <h2 class="section-title">Vamos descobrir o que seu celular precisa?</h2>
+                <p class="section-subtitle">Conte rapidamente o que aconteceu. Nossa equipe avalia seu aparelho e orienta você sobre a melhor solução.</p>
+            </div>
+            
+            <div class="quote-form-container fade-up">
+                <form id="quote-form">
+                    <div class="form-group">
+                        <label class="form-label" for="nome">Nome</label>
+                        <input type="text" id="nome" class="form-control" required placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="modelo">Modelo do aparelho</label>
+                        <input type="text" id="modelo" class="form-control" required placeholder="Ex: iPhone 13, Galaxy S22">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="problema">Problema</label>
+                        <textarea id="problema" class="form-control" required placeholder="Descreva o que está acontecendo..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-green btn-submit">Solicitar orçamento pelo WhatsApp</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+        <section class="section">
+        <div class="container fade-up" style="text-align: center;">
+            <h2 class="section-title">Conheça nosso espaço em Aracruz</h2>
+            <p style="color: var(--text-light); max-width: 600px; margin: 0 auto 24px;">
+                Rua Manoel Luiz Selvatici, 11 - Jequitibá, Aracruz/ES<br>
+                <strong>Atendimento:</strong> Segunda a domingo (Horário flexível mediante agendamento).
+            </p>
+            
+            <a href="https://share.google/vV0KTAlCF45z09za7" target="_blank" class="btn btn-green" style="margin-bottom: 40px;">
+                📍 Ver Localização no Google Maps
+            </a>
+
+            <div class="location-showcase">
+                <div class="media-box">
+                    <video autoplay loop muted playsinline>
+                        <source src="video2site.mp4" type="video/mp4">
+                        Seu navegador não suporta vídeos.
+                    </video>
+                </div>
+                <div class="media-box">
+                    <img src="loja.png" alt="Fachada da loja RePhone">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section cta-final">
+        <div class="container fade-up">
+            <h2 class="section-title" style="color: white;">Seu celular merece cuidado.</h2>
+            <p class="section-subtitle">Fale com a RePhone e descubra a melhor solução para o seu aparelho.</p>
+            <a href="https://wa.me/5527995291669" target="_blank" class="btn btn-gold">Falar pelo WhatsApp</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo" style="margin-bottom: 16px;">
+                        <span class="re">Re</span><span class="phone">Phone</span>
+                    </div>
+                    <p>Seu celular. Nosso cuidado.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <a href="https://wa.me/5527995291669" target="_blank">WhatsApp: (27) 99529-1669</a>
+                    <a href="https://instagram.com/rephonearacruz" target="_blank">Instagram: @rephonearacruz</a>
+                    <a href="mailto:rp.rephone@gmail.com">E-mail: rp.rephone@gmail.com</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Endereço</h4>
+                    <p>Rua Manoel Luiz Selvatici, 11<br>Jequitibá<br>Aracruz/ES</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Dimension Solutions LTDA - CNPJ: 67.731.179/0001-28</p>
+                <p>&copy; 2026 RePhone. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/5527995291669" target="_blank" class="float-wa">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+        </svg>
+    </a>
+
+    <script>
+        // Menu Mobile
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.getElementById('nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.remove('active');
+            });
+        });
+
+        // Form Submit to WhatsApp
+        document.getElementById('quote-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const nome = document.getElementById('nome').value;
+            const modelo = document.getElementById('modelo').value;
+            const problema = document.getElementById('problema').value;
+            
+            const texto = `Olá, equipe RePhone! Meu nome é ${nome}. Gostaria de solicitar um orçamento para o meu ${modelo}. O problema que ele apresenta é: ${problema}.`;
+            const textoCodificado = encodeURIComponent(texto);
+            
+            window.open(`https://wa.me/5527995291669?text=${textoCodificado}`, '_blank');
+        });
+
+        // Intersection Observer para animações
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-up').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
